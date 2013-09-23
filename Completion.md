@@ -4,18 +4,18 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Affliction
 
+- ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☑ Useful for raiding
-- ☑ Updated for `5.4`
 
 ### Demonology
 
+- ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ Updated for `5.4`
 
 ### Destruction
 
+- ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☑ Useful for raiding
-- ☑ Updated for `5.4`
