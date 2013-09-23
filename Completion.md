@@ -4,24 +4,18 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Affliction
 
-<ul class="task-list">
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Usable</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Optimal priorities</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Updated for <code>5.4</code></li>
-</ul>
+- ☑ Useful for farming
+- ☑ Useful for raiding
+- ☑ Updated for `5.4`
 
 ### Demonology
 
-<ul class="task-list">
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Usable</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Optimal priorities</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Updated for <code>5.4</code></li>
-</ul>
+- ☐ Useful for farming
+- ☐ Useful for raiding
+- ☐ Updated for `5.4`
 
 ### Destruction
 
-<ul class="task-list">
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Usable</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Optimal priorities</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked> Updated for <code>5.4</code></li>
-</ul>
+- ☑ Useful for farming
+- ☑ Useful for raiding
+- ☑ Updated for `5.4`
