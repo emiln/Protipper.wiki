@@ -7,15 +7,18 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☑ Useful for raiding
+- ☐ 100% optimal
 
 ### Demonology
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
+- ☐ 100% optimal
 
 ### Destruction
 
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☑ Useful for raiding
+- ☐ 100% optimal
