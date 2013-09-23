@@ -2,11 +2,11 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ## Warlock
 
-### Affliction
+### Affliction (WIP: Emil)
 
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
-- ☑ Useful for raiding
+- ☐ Useful for raiding
 - ☐ 100% optimal
 
 ### Demonology
@@ -16,7 +16,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Useful for raiding
 - ☐ 100% optimal
 
-### Destruction
+### Destruction (WIP: Emil)
 
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
