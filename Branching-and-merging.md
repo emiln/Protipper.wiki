@@ -1,0 +1,1 @@
+This is where I will sooner or later write a huge wall of text regarding our take on branching and merging.
