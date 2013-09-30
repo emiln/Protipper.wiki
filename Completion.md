@@ -7,14 +7,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Unholy
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Druid
 
@@ -23,14 +23,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Feral
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Hunter
 
@@ -39,21 +39,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Marksmanship
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Survival
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Mage
 
@@ -62,21 +62,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Fire
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Frost
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Monk
 
@@ -85,7 +85,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Paladin
 
@@ -94,7 +94,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Priest
 
@@ -103,7 +103,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Rogue
 
@@ -112,21 +112,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Combat
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Subtlety
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Shaman
 
@@ -135,14 +135,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Enhancement
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Warlock
 
@@ -151,21 +151,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Demonology
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Destruction (WIP: Emil)
 
 - ☑ Updated for `5.4`
 - ☑ Useful for farming
 - ☑ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ## Warrior
 
@@ -174,11 +174,11 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
 
 ### Fury
 
 - ☐ Updated for `5.4`
 - ☐ Useful for farming
 - ☐ Useful for raiding
-- ☐ 100% optimal
+- ☐ Confirmed by raiders
