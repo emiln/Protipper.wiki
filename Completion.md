@@ -4,14 +4,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Frost
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Unholy
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -20,14 +20,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Balance
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Feral
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -36,21 +36,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Beast Mastery
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Marksmanship
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Survival
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -59,21 +59,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Arcane
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Fire
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Frost
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -82,7 +82,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Windwalker
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -91,7 +91,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Retribution
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -100,7 +100,7 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Shadow
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -109,21 +109,21 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Assassination
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Combat
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Subtlety
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -132,14 +132,14 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Elemental
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Enhancement
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
@@ -148,37 +148,37 @@ Currently not all classes have sensible priority lists, and not all lists are fu
 
 ### Affliction (WIP: Emil)
 
-- ☑ Updated for `5.4`
-- ☑ Useful for farming
+- ☐ Updated for `6.0`
+- ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Demonology
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Destruction (WIP: Emil)
 
-- ☑ Updated for `5.4`
-- ☑ Useful for farming
-- ☑ Useful for raiding
+- ☐ Updated for `6.0`
+- ☐ Useful for farming
+- ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ## Warrior
 
 ### Arms
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
 
 ### Fury
 
-- ☐ Updated for `5.4`
+- ☐ Updated for `6.0`
 - ☐ Useful for farming
 - ☐ Useful for raiding
 - ☐ Confirmed by raiders
